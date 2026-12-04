@@ -1,10 +1,10 @@
 :root {
   color-scheme: dark;
-  --bg: #121214;
-  --text: #d6d6da;
-  --heading: #f2f2f4;
-  --accent: #d48ae8;
-  --accent-hover: #ecc4f7;
+  --bg: #121212;
+  --text: #ffffff;
+  --heading: #ffffff;
+  --accent: #9e9eff;
+  --accent-hover: #c4c4ff;
 }
 
 html,
@@ -32,7 +32,7 @@ body .name {
 body a,
 body a:visited {
   color: var(--accent) !important;
-  text-decoration: none;
+  text-decoration: underline;
 }
 
 body a:hover,
