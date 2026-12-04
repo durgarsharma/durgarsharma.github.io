@@ -1,0 +1,42 @@
+:root {
+  color-scheme: dark;
+  --bg: #121214;
+  --text: #d6d6da;
+  --heading: #f2f2f4;
+  --accent: #d48ae8;
+  --accent-hover: #ecc4f7;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+body table,
+body tr,
+body td,
+body p,
+body li {
+  color: var(--text);
+}
+
+body h1,
+body h2,
+body h3,
+body strong,
+body .name {
+  color: var(--heading);
+}
+
+body a,
+body a:visited {
+  color: var(--accent) !important;
+  text-decoration: none;
+}
+
+body a:hover,
+body a:focus-visible {
+  color: var(--accent-hover) !important;
+  text-decoration: underline;
+}
